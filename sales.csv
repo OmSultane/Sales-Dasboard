@@ -1,0 +1,11 @@
+Product_ID,Product_Name,Category,Price_USD,Stock_Quantity,Rating,Reviews_Count,In_Stock,Release_Date,Discount_Percent
+101,Laptop,Electronics,899.99,45,4.8,1250,True,2023-01-15,5
+102,Wireless Mouse,Accessories,29.99,250,4.5,450,True,2022-06-20,10
+103,USB-C Cable,Accessories,12.99,500,4.3,320,True,2021-11-10,15
+104,"Monitor 27""",Electronics,349.99,30,4.7,890,True,2023-08-05,0
+105,Keyboard Mechanical,Accessories,149.99,120,4.6,620,False,2023-03-12,20
+106,Webcam HD,Accessories,59.99,80,4.4,280,True,2022-09-18,5
+107,Headphones Bluetooth,Accessories,89.99,150,4.5,510,True,2023-05-22,10
+108,Desk Lamp LED,Home Office,39.99,200,4.2,190,True,2023-02-28,12
+109,Phone Stand,Home Office,15.99,350,4.1,150,True,2022-12-01,8
+110,Screen Protector,Accessories,9.99,600,4.0,210,True,2023-07-14,25
